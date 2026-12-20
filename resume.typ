@@ -80,11 +80,11 @@
 #entry(
   [Crix: AI Voice Assistant for Linux Desktop | #link("https://github.com/Aerex0/Crix")[GitHub]],
   [Feb 2026],
-  subtitle: [Python, LiveKit Agents, Deepgram Nova-3, GPT-4.1 Mini, ElevenLabs],
+  subtitle: [Python, faster-whisper, Kokoro, Ollama, AT-SPI, MCP],
 )
-- Built a real-time *voice assistant* on *LiveKit Agents*, chaining *Deepgram Nova-3* (STT), *GPT-4.1 Mini* (LLM) and *ElevenLabs Turbo* (TTS) with *Silero VAD* noise filtering and wake-word activation.
-- Engineered *15+ desktop automation tools* for keyboard, mouse, clipboard, window and workspace control via `ydotool` and `xdotool`, letting voice commands type text, click, switch workspaces and run safe shell commands.
-- Added *browser-use* web automation, *Tavily* live web search and *persistent cross-session memory*, enabling end-to-end workflows such as checking Gmail, online shopping and launching apps, entirely by voice.
+- Rebuilt Crix as a *fully offline Linux voice assistant* with faster-whisper, Kokoro and Ollama, adding wake-word activation, interruptible sentence-by-sentence speech and an *LLM-free path* for common desktop commands.
+- Enabled voice control of native apps on *Wayland and X11* by matching spoken descriptions to *AT-SPI accessibility trees*, falling back to OCR and vision over numbered screenshots when no reliable match is found.
+- Built *128 automation tools* with per-turn selection, *MCP* integration and risk-based approvals; created *CrixBench*, a *52-task benchmark* that measures tool selection, confirmation behavior and response latency.
 
 // ---------- SKILLS ----------
 #section[Technical Skills]

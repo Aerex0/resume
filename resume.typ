@@ -61,7 +61,7 @@
 - Outperformed all baselines on Task 1 with Answer Relevancy of *0.86* and Contextual Faithfulness of *0.71* vs. HyDE (0.61), IRCoT (0.30) and RAPTOR (0.48); introduced batched RAPTOR summarization achieving a *\~10x build-time reduction (1500s to 130s at 80K tokens)* using vLLM with PagedAttention on L40S GPUs.
 
 #entry(
-  [Safesign: Secure Access Layer for AI Agents and Ethereum Wallets | #link("https://github.com/jayeshpuri/re0")[GitHub]],
+  [Safesign: Secure Access Layer for AI Agents and Ethereum Wallets | #link("https://github.com/Aerex0/re0")[GitHub]],
   [Nov 2026],
   subtitle: [TypeScript, Pi Agent, MCP, ethers.js, Solidity/Foundry, Railgun, zkAPI, Tor, Bwrap/Seatbelt],
 )
@@ -78,15 +78,16 @@
 - Built an end-to-end training and evaluation pipeline on the *WMT 2014 English-German* dataset with a custom vocabulary builder, batch training, and *cross-entropy loss* with *backpropagation* and weight updates across train, val and test sets, reinforcing a ground-level understanding of gradient flow through attention.
 
 #entry(
-  [Crix: AI Voice Assistant for Linux Desktop | #link("https://github.com/Aerex0/Crix")[GitHub]],
-  [Feb 2026],
-  subtitle: [Python, faster-whisper, Kokoro, Ollama, AT-SPI, MCP],
+  [Incanta: AI Voice Assistant for Linux Desktop | #link("https://github.com/Aerex0/Incanta")[GitHub]],
+  [Feb 2026 – Present],
+  subtitle: [Python, faster-whisper, Kokoro/ONNX, Sarvam, AT-SPI, MCP, Wayland],
 )
-- Rebuilt Crix as a *fully offline Linux voice assistant* with faster-whisper, Kokoro and Ollama, adding wake-word activation, interruptible sentence-by-sentence speech and an *LLM-free path* for common desktop commands.
-- Enabled voice control of native apps on *Wayland and X11* by matching spoken descriptions to *AT-SPI accessibility trees*, falling back to OCR and vision over numbered screenshots when no reliable match is found.
-- Built *128 automation tools* with per-turn selection, *MCP* integration and risk-based approvals; created *CrixBench*, a *52-task benchmark* that measures tool selection, confirmation behavior and response latency.
+- Built a *voice assistant* for Hyprland/Sway/GNOME/KDE/X11: Whisper STT, Silero VAD and Kokoro TTS under a Sarvam LLM, with wake-word/push-to-talk and *LLM-free fast path* for instant commands.
+- Controls real apps with no APIs via *AT-SPI accessibility trees*, falling back to *set-of-marks vision grounding* and learned flows; kernel-level input behind a kill switch and *risk-tiered approvals*.
+- Built *153 typed tools* with per-turn selection, an *MCP server* for Claude Code/Cursor, and *IncantaBench* — 52 tasks scoring tool choice, arguments, confirmations and latency, plus an offline speed benchmark; *1,600+ tests*.
 
 // ---------- SKILLS ----------
+
 #section[Technical Skills]
 *Languages:* Python, Go, JavaScript, TypeScript, Bash, SQL \
 *ML, DL & NLP:* PyTorch, TensorFlow, Keras, HuggingFace, LoRA, PEFT, sentence-transformers \
